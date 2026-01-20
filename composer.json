@@ -1,0 +1,23 @@
+{
+  "name": "faruque-ashad/laravel-solid-repository-scaffold",
+  "description": "Laravel project scaffold with SOLID & Repository pattern",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.0",
+    "illuminate/support": "^10.0|^11.0|^12.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Faruque5698\\SolidRepository\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Faruque5698\\SolidRepository\\LaravelScaffoldServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "stable"
+}
